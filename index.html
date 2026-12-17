@@ -332,31 +332,7 @@
   <!-- Mobile backdrop for nav drawer -->
   <div id="nav-backdrop" class="nav-backdrop hidden" aria-hidden="true"></div>
 
-  <!-- Login / Access Gate Modal -->
-  <div id="quiz-auth-overlay" class="quiz-auth-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="quiz-auth-title">
-    <div class="quiz-auth-card">
-      <div class="quiz-auth-header">
-        <span class="quiz-auth-icon" aria-hidden="true">📚</span>
-        <div>
-          <h2 id="quiz-auth-title" class="quiz-auth-title">Đăng nhập ÔN TẬP HỌC KỲ 1 - Hcuong 12A1</h2>
-          <p class="quiz-auth-sub">Nhập tên của bạn và chọn môn học để bắt đầu.</p>
-        </div>
-      </div>
 
-      <form id="quiz-auth-form" class="quiz-auth-form">
-        <div class="quiz-field">
-          <label for="quiz-display-name">Tên</label>
-          <input id="quiz-display-name" type="text" class="quiz-input" placeholder="Ví dụ: Vy, Vân, Cường, Nguyễn Văn Khoa" maxlength="60" required autocomplete="name" />
-        </div>
-
-        <div class="quiz-field">
-          <label>Chọn môn học</label>
-          <div id="quiz-subject-grid" class="quiz-subject-grid" role="radiogroup" aria-label="Chọn môn học">
-            <button type="button" class="quiz-subject-btn active" data-subject="tienganh"><span>🇬🇧</span><span>Tiếng Anh</span></button>
-            <button type="button" class="quiz-subject-btn" data-subject="lichsu"><span>📜</span><span>Lịch sử</span></button>
-            <button type="button" class="quiz-subject-btn" data-subject="dialy"><span>🌍</span><span>Địa lí</span></button>
-          </div>
-        </div>
 
         <p id="quiz-auth-error" class="quiz-auth-error hidden" role="alert"></p>
 
@@ -364,13 +340,6 @@
           Vào làm bài
         </button>
       </form>
-
-      <div id="quiz-lock-box" class="quiz-lock-box hidden">
-        <p id="quiz-lock-message" class="quiz-lock-message"></p>
-        <button type="button" id="quiz-retry-login-btn" class="btn btn-secondary" style="width:100%;justify-content:center;">
-          Thử đăng nhập lại
-        </button>
-      </div>
     </div>
   </div>
 </body>
